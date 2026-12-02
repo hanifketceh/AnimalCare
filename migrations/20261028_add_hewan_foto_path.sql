@@ -1,0 +1,2 @@
+ALTER TABLE hewan
+    ADD COLUMN foto_path VARCHAR(255) NULL;
